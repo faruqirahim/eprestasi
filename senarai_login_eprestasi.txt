@@ -1,0 +1,97 @@
+====================================================================================================
+                         SISTEM e-PRESTASI v2.0 - SENARAI LOGIN & KATA LALUAN                        
+                           URL Log Masuk: http://localhost/localdev/eprestasi-v2/public/admin/login 
+                           Tarikh Dijana: 21/11/2026 14:50:12                               
+                           Jumlah Pengguna: 59 akaun                              
+====================================================================================================
+
+NOTA KESELAMATAN:
+Semua akaun yang didaftarkan daripada pangkalan data / seeder menggunakan kata laluan lalai: 'password'
+Sekiranya pengguna telah menukar kata laluan melalui sistem, pengguna perlu menggunakan kata laluan baharu.
+
+----------------------------------------------------------------------------------------------------
+>> KUMPULAN PERANAN: PENTADBIR PTJ (51 akaun)
+----------------------------------------------------------------------------------------------------
+BIL  | USERNAME         | PASSWORD     | NAMA PEGAWAI                     | EMEL                           | PTJ / AGENSI
+----------------------------------------------------------------------------------------------------
+1    | aida             | password     | AIDA BINTI ABDULLAH              | aida@eprestasi.gov.my          | BAHAGIAN KESIHATAN PERGIGIAN
+2    | amiza            | password     | AMIZA BINTI AYOB                 | amiza@eprestasi.gov.my         | BAHAGIAN KESIHATAN PERGIGIAN
+3    | atifah           | password     | ATIFAH BINTI AZMI                | atifah@eprestasi.gov.my        | HOSPITAL TUANKU FAUZIAH
+4    | awanis           | password     | AWANIS BINTI ZAINOL              | awanis@eprestasi.gov.my        | IBU PEJABAT JKN PERLIS
+5    | azeyla           | password     | AZEYLA BINTI IDZHAR              | azeyla@eprestasi.gov.my        | PEJABAT KESIHATAN DAERAH KANGAR
+6    | azila            | password     | AZILA BINTI ABDULLAH             | azila@eprestasi.gov.my         | IBU PEJABAT JKN PERLIS
+7    | azirah           | password     | AZIRAH BINTI MANSOR              | azirah@eprestasi.gov.my        | HOSPITAL TUANKU FAUZIAH
+8    | azizah           | password     | AZIZAH BINTI ZAKARIA             | azizah@eprestasi.gov.my        | HOSPITAL TUANKU FAUZIAH
+9    | fatin            | password     | FATIN IWANI BINTI MANSOR         | fatin@eprestasi.gov.my         | PEJABAT KESIHATAN DAERAH KANGAR
+10   | hamiza           | password     | HAMIZA BINTI MAHZAN              | hamiza@eprestasi.gov.my        | HOSPITAL TUANKU FAUZIAH
+11   | hashim           | password     | HASHIM BIN SALLEH                | hashim@eprestasi.gov.my        | IBU PEJABAT JKN PERLIS
+12   | intan            | password     | INTAN AZURA BINTI ISHAK          | intan@eprestasi.gov.my         | PEJABAT KESIHATAN DAERAH KANGAR
+13   | ismayazat        | password     | ISMA YAZAT BINTI OMAR            | ismayazat@eprestasi.gov.my     | HOSPITAL TUANKU FAUZIAH
+14   | dijah            | password     | KHADIJAH BINTI MOHAMAD HALMI     | dijah@eprestasi.gov.my         | IBU PEJABAT JKN PERLIS
+15   | khainiza         | password     | KHAINIZA BINTI KHALID            | khainiza@eprestasi.gov.my      | PEJABAT KESIHATAN DAERAH KANGAR
+16   | khairulniza      | password     | KHAIRULNIZA BINTI ABDUL KARIM    | khairulniza@eprestasi.gov.my   | HOSPITAL TUANKU FAUZIAH
+17   | marini           | password     | MARINI BINTI CHE SHAARI          | marini@eprestasi.gov.my        | HOSPITAL TUANKU FAUZIAH
+18   | minah            | password     | MINAH BINTI ISMAIL               | minah@eprestasi.gov.my         | PEJABAT KESIHATAN DAERAH KANGAR
+19   | afizzie          | password     | MOHD AFIZZIE BIN AZIZ            | afizzie@eprestasi.gov.my       | IBU PEJABAT JKN PERLIS
+20   | fazli            | password     | MOHD FAZLI BIN FADZIL            | fazli@eprestasi.gov.my         | HOSPITAL TUANKU FAUZIAH
+21   | hisham           | password     | MOHD HISHAM BINTI BAHAROM        | hisham@eprestasi.gov.my        | HOSPITAL TUANKU FAUZIAH
+22   | murniliza        | password     | MURNILIZA BINTI ABDULLAH         | murniliza@eprestasi.gov.my     | HOSPITAL TUANKU FAUZIAH
+23   | jiah             | password     | NADZIRAH BINTI MOHD FAUZI        | jiah@eprestasi.gov.my          | PEJABAT KESIHATAN DAERAH KANGAR
+24   | munirah          | password     | NIK MUNIRAHBINTI MUHD NUR        | munirah@eprestasi.gov.my       | HOSPITAL TUANKU FAUZIAH
+25   | hasmiwati        | password     | NOORHASMIWATI BINTI MD ZAINOL    | hasmiwati@eprestasi.gov.my     | HOSPITAL TUANKU FAUZIAH
+26   | adibah           | password     | NOR ADIBAH BINTI AFFANDI         | adibah@eprestasi.gov.my        | IBU PEJABAT JKN PERLIS
+27   | azlina           | password     | NOR AZLINA BINTI BAKAR           | azlina@eprestasi.gov.my        | BAHAGIAN PERKHIDMATAN FARMASI
+28   | bismilkama       | password     | NOR BISMILKAMA BINTI NORDIN      | bismilkama@eprestasi.gov.my    | HOSPITAL TUANKU FAUZIAH
+29   | noradila         | password     | NORADILA BINTI MUHAMMAD JIDI     | noradila@eprestasi.gov.my      | IBU PEJABAT JKN PERLIS
+30   | norazihan        | password     | NORAZIHAN BINTI SETOPHA          | norazihan@eprestasi.gov.my     | HOSPITAL TUANKU FAUZIAH
+31   | miza             | password     | NORHAMIZAH BINTI MOHAD HADI      | miza@eprestasi.gov.my          | BAHAGIAN KESIHATAN PERGIGIAN
+32   | haniza           | password     | NORHANIZA BINTI ZAINON           | haniza@eprestasi.gov.my        | IBU PEJABAT JKN PERLIS
+33   | norhisham        | password     | NORHISHAM BINTI HASSAN           | norhisham@eprestasi.gov.my     | HOSPITAL TUANKU FAUZIAH
+34   | zaimi            | password     | NORZAIMI BIN NORDIN              | zaimi@eprestasi.gov.my         | IBU PEJABAT JKN PERLIS
+35   | hani             | password     | NUR HANIZAH BINTI AZHAM          | hani@eprestasi.gov.my          | PEJABAT KESIHATAN DAERAH KANGAR
+36   | nur_izzate       | password     | NUR IZZATE BINTI MAZNAN          | nur_izzate@eprestasi.gov.my    | HOSPITAL TUANKU FAUZIAH
+37   | sakinah          | password     | NURSAKINAH BINTI OTHMAN          | sakinah@eprestasi.gov.my       | PEJABAT KESIHATAN DAERAH KANGAR
+38   | nurulyusniza     | password     | NURUL YUSNIZA BINTI MD ZAIN      | nurulyusniza@eprestasi.gov.my  | HOSPITAL TUANKU FAUZIAH
+39   | rizarazmin       | password     | RIZA RAZMIN BIN RADZI            | rizarazmin@eprestasi.gov.my    | HOSPITAL TUANKU FAUZIAH
+40   | rosnani          | password     | ROSNANI BINTI SALEH              | rosnani@eprestasi.gov.my       | HOSPITAL TUANKU FAUZIAH
+41   | ruzaini          | password     | RUZAINI BINTI ROSLI              | ruzaini@eprestasi.gov.my       | HOSPITAL TUANKU FAUZIAH
+42   | farizah          | password     | SITI NUR FARIZAH BINTI FALUDZI   | farizah@eprestasi.gov.my       | HOSPITAL TUANKU FAUZIAH
+43   | sitisarah        | password     | SITI SARAH BINTI ISHAK           | sitisarah@eprestasi.gov.my     | HOSPITAL TUANKU FAUZIAH
+44   | suhana           | password     | SUHANA BINTI AB HAMID            | suhana@eprestasi.gov.my        | PEJABAT KESIHATAN DAERAH KANGAR
+45   | suzana           | password     | SUZANA BINTI SALLEH              | suzana@eprestasi.gov.my        | PEJABAT KESIHATAN DAERAH KANGAR
+46   | emelia           | password     | TENGKU NOOREMELIA BINTI TENGKU B | emelia@eprestasi.gov.my        | IBU PEJABAT JKN PERLIS
+47   | irna             | password     | WAN IRNAYUFZAN HANI BINTI WAN AB | irna@eprestasi.gov.my          | BAHAGIAN PERKHIDMATAN FARMASI
+48   | zaihada          | password     | ZAIHADA BINTI YAHYA              | zaihada@eprestasi.gov.my       | HOSPITAL TUANKU FAUZIAH
+49   | zamri            | password     | ZAMRI BIN ISMAIL                 | zamri@eprestasi.gov.my         | PEJABAT KESIHATAN DAERAH KANGAR
+50   | zarul            | password     | ZARUL AKIF BIN ROSMI             | zarul@eprestasi.gov.my         | IBU PEJABAT JKN PERLIS
+51   | yanie            | password     | ZURIANI BINTI ZAKARIA            | yanie@eprestasi.gov.my         | BAHAGIAN PERKHIDMATAN FARMASI
+
+----------------------------------------------------------------------------------------------------
+>> KUMPULAN PERANAN: URUS SETIA PPSM (5 akaun)
+----------------------------------------------------------------------------------------------------
+BIL  | USERNAME         | PASSWORD     | NAMA PEGAWAI                     | EMEL                           | PTJ / AGENSI
+----------------------------------------------------------------------------------------------------
+52   | azmi             | password     | AZMI BIN ABDUL LATIP             | azmi@eprestasi.gov.my          | IBU PEJABAT JKN PERLIS
+53   | laily            | password     | LAILY NORZALIZA BINTI ZAHIR QASM | laily@eprestasi.gov.my         | IBU PEJABAT JKN PERLIS
+54   | faizal           | password     | MOHAMED FAIZAL BIN OMAR          | faizal@eprestasi.gov.my        | IBU PEJABAT JKN PERLIS
+55   | naimah           | password     | NAIMAH BINTI YUNUS               | naimah@eprestasi.gov.my        | IBU PEJABAT JKN PERLIS
+56   | azlinda          | password     | NORAZLINDA BINTI ALI             | azlinda@eprestasi.gov.my       | IBU PEJABAT JKN PERLIS
+
+----------------------------------------------------------------------------------------------------
+>> KUMPULAN PERANAN: PEGAWAI PENILAI (1 akaun)
+----------------------------------------------------------------------------------------------------
+BIL  | USERNAME         | PASSWORD     | NAMA PEGAWAI                     | EMEL                           | PTJ / AGENSI
+----------------------------------------------------------------------------------------------------
+57   | penilai          | password     | Dr. Ahmad Penilai (Pegawai Penil | penilai@eprestasi.gov.my       | IBU PEJABAT JKN PERLIS
+
+----------------------------------------------------------------------------------------------------
+>> KUMPULAN PERANAN: SUPER ADMIN (2 akaun)
+----------------------------------------------------------------------------------------------------
+BIL  | USERNAME         | PASSWORD     | NAMA PEGAWAI                     | EMEL                           | PTJ / AGENSI
+----------------------------------------------------------------------------------------------------
+58   | admin            | password     | Pentadbir Utama e-Prestasi       | admin@eprestasi.gov.my         | IBU PEJABAT JKN PERLIS
+59   | superadmin       | password     | superadmin                       | superadmin@eprestasi.gov.my    | IBU PEJABAT JKN PERLIS
+
+====================================================================================================
+                                     TAMAT SENARAI PENGGUNA                                         
+====================================================================================================
